@@ -1,0 +1,51 @@
+.app-shell {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.app-brand-mark {
+  display: block;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f97316 0%, #fb923c 55%, #f59e0b 100%);
+  box-shadow: 0 6px 16px rgba(249, 115, 22, 0.35);
+  position: relative;
+}
+.app-brand-mark::after {
+  content: '';
+  position: absolute;
+  inset: 9px;
+  border-radius: 4px;
+  background:
+    linear-gradient(225deg, rgba(255, 255, 255, 0.95) 50%, transparent 50%);
+  opacity: 0.85;
+}
+
+.app-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+.app-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* Consistent section heading style across cards */
+.card h2 {
+  color: var(--text-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.72rem !important;
+  font-weight: 700;
+}

@@ -1,0 +1,45 @@
+.ag-theme-alpine {
+  --ag-font-family: 'Inter', system-ui, sans-serif;
+  --ag-font-size: 13px;
+  --ag-foreground-color: #1b2030;
+  --ag-header-foreground-color: #6b7280;
+  --ag-header-background-color: #f7f8fb;
+  --ag-border-color: #eceef3;
+  --ag-row-border-color: #eef0f5;
+  --ag-row-hover-color: #f7f9ff;
+  --ag-header-column-resize-handle-color: #e4e7ee;
+  --ag-selected-row-background-color: #fff6ee;
+  --ag-input-focus-border-color: #f97316;
+  --ag-borders: none;
+  --ag-header-height: 42px;
+  --ag-row-height: 40px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.ag-theme-alpine .ag-header {
+  border-bottom: 1px solid var(--border);
+}
+.ag-theme-alpine .ag-header-cell-text {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 11px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.ag-theme-alpine .editable-cell {
+  background-color: #fff8e6;
+  cursor: text;
+  font-weight: 600;
+  color: #92590a;
+}
+
+.ag-theme-alpine .editable-cell:hover {
+  background-color: #fdecc8;
+  box-shadow: inset 0 0 0 1px #e0a93c;
+}
